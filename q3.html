@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discover Egypt - Step 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="questions-container">
+        <!-- شريط التقدم: 75% -->
+        <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+        
+        <h2>Which area do you prefer?</h2>
+        
+        <div class="options-grid">
+            <button class="option-btn" onclick="saveAndNext('region', 'Cairo & Giza', 'Q4.html')">🏙️ Cairo & Giza</button>
+            <button class="option-btn" onclick="saveAndNext('region', 'Upper Egypt', 'Q4.html')">🏛️ Upper Egypt (Luxor & Aswan)</button>
+            <button class="option-btn" onclick="saveAndNext('region', 'Sinai & Red Sea', 'Q4.html')">🌊 Sinai & Red Sea</button>
+            <button class="option-btn" onclick="saveAndNext('region', 'North Coast & Desert', 'Q4.html')">🐪 North Coast & Desert</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

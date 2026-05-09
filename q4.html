@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Discover Egypt - Final Step</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="questions-container">
+        <div class="progress-bar"><div class="progress" style="width: 100%"></div></div>
+        <h2>What do you enjoy the most?</h2>
+        <div class="options-grid">
+            <button class="option-btn" onclick="selectOption(this, 'Exploring & Walking')">👟 Exploring & Walking</button>
+            <button class="option-btn" onclick="selectOption(this, 'Relaxing & Views')">🌅 Relaxing & Views</button>
+            <button class="option-btn" onclick="selectOption(this, 'Photography')">📸 Photography</button>
+            <button class="option-btn" onclick="selectOption(this, 'Shopping & Markets')">🛍️ Shopping & Markets</button>
+        </div>
+        <button class="action-btn" onclick="submitJourney('activity', 'results.html')">Discover your Destination ✨</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+/* تنسيق الصفحة بالكامل والخلفية */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    /* هنا التعديل: ربطنا الصورة اللي في الفولدر بتاعك بدل رابط الموقع القديم */
+    background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), 
+                url("egypt.jpg");
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    overflow: hidden;
+}
+
+/* إضافة كلمة Discover Egypt كعنوان ثابت في الخلفية */
+
+body::before {
+  content: "Discover Egypt";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 250px; /* الارتفاع اللي هيغطيه اللون الأسود */
+  
+  /* التدرج من الأسود المعتم إلى الشفاف تماماً */
+  background: linear-gradient(to bottom, 
+      rgba(0, 0, 0, 0.9) 0%,   /* أسود في الأعلى */
+      rgba(0, 0, 0, 0.7) 50%,  /* يبدأ يخف في المنتصف */
+      transparent 100%         /* يتلاشى تماماً في النهاية */
+  );
+
+  /* تنسيق النص ليظهر في المنتصف */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 60px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 12px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+
+/* حاوية الأسئلة الأساسية */
+.questions-container {
+margin-left: auto;!important;
+margin-right: 15%;!important;
+margin-top: 150px;!important;
+
+    /* 1. خلفية بيضاء شفافة (الدرجة الهادية اللي طلبتيها) */
+    background-color: rgba(255, 255, 255, 0.65) !important;
+    
+    /* 2. تأثير التغبيش (السر في شكل الزجاج الفخم) */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    
+    /* 3. تحديد الأبعاد والتوسيط */
+    width: 35%;!important;
+  min-width: 380px;!important;
+
+   
+    padding: 35px;
+    
+    /* 4. حواف دائرية ناعمة */
+    border-radius: 25px;
+    
+    /* 5. إطار أبيض رفيع جداً بيحدد أطراف الحاوية */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    
+    /* 6. ظل ناعم عشان يدي عمق للمربع فوق الصورة */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    
+    /* 7. ضمان ظهورها في المنتصف وفوق أي عناصر أخرى */
+    display: block !important;
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+/* تنسيق إضافي للأزرار جوه الحاوية عشان تليق على التصميم الجديد */
+.option-btn {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px 0;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1rem;
+}
+
+.option-btn:hover {
+    background-color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* تنسيق السؤال الرئيسي */
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+}
+
+/* تنسيق الأزرار (الاختيارات) */
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  
+  /* جعل خلفية الزر بيضاء بوضوح أقل أو شفافة */
+  background: rgba(255, 255, 255, 0.8); 
+  
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500; /* عشان الكلام يوضح أكتر */
+}
+
+/* إضافة تأثير عند الوقوف بالماوس على الزر */
+.option-btn:hover {
+  background: #fff; /* الزر ينور أبيض تماماً */
+  transform: translateY(-2px); /* حركة بسيطة للفوق */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+
+
+/* شريط التقدم */
+.progress-bar {
+    height: 6px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: #d4af37; /* لون ذهبي لشريط التقدم */
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 22px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* شبكة الأزرار */
+.options-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.option-btn {
+    padding: 14px 20px;
+    border: 2px solid #d4af37;
+    background: transparent;
+    color: #2c3e50;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.option-btn:hover {
+    background-color: #d4af37;
+    color: white;
+    transform: scale(1.02);
+}
+
+/* زر Next و Submit */
+.action-btn {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    display: none; 
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(41, 128, 185, 0.3);
+}
+
+.action-btn.show {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
